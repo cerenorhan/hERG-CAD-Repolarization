@@ -1,0 +1,62 @@
+# Default: exclude all files
+*
+
+# Allow directory traversal
+!*/
+
+# Repository documentation and environment
+!/.gitignore
+!/.dockerignore
+!/README.md
+!/LICENSE
+!/CITATION.cff
+!/Dockerfile
+!/renv.lock
+
+# R source code
+!/R/**/*.R
+!/R/**/*.r
+
+# Analysis configuration
+!/config/analysis_config.yml
+
+# Computational environment
+!/environment/check_environment.R
+!/environment/install_packages.R
+!/environment/snapshot_environment.R
+!/environment/packages.txt
+!/environment/r-packages.tsv
+!/environment/system-packages.tsv
+!/environment/session-info.txt
+
+# Documentation
+!/docs/*.md
+!/data/README.md
+
+# Confidential data: always excluded
+/data/raw/
+/data/processed/
+/results/
+/logs/
+/reports/
+
+**/*PRIVATE*
+**/*private*
+**/*.sav
+**/*.csv
+**/*.xlsx
+**/*.xls
+**/*.rds
+**/*.RDS
+**/*.rda
+**/*.RData
+**/*.rdata
+**/*.sha256
+
+# Credentials and local settings
+**/.env
+**/.env.*
+**/.Renviron
+**/.Rhistory
+**/*.pem
+**/*.key

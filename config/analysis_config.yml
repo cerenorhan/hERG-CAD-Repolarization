@@ -1,0 +1,11 @@
+# Paths are container-relative. Analysis scripts will be added in WP2 onward.
+seed: 897
+input_file: data/raw/HERGs_NADA_amine.sav
+primary_outcome: pending_ecg_qc
+
+figure_style:
+  font: Liberation Sans
+  single_panel_width_mm: 85
+  png_dpi: 300
+  tiff_dpi: 600
+  assemble_panels: false
